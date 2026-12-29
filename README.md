@@ -1,3 +1,5 @@
+<div align="center">
+  
 # 🏕️ Cibo Outdoor — Aplikasi Rental & E-Commerce Peralatan Outdoor
 
 ![Flutter](https://img.shields.io/badge/Flutter-Stable-02569B?style=for-the-badge&logo=flutter&logoColor=white)
@@ -10,18 +12,6 @@
 
 ---
 
-## 👤 Identitas Pengembang (Tugas / Proyek)
-
-| Keterangan | Detail |
-| :--- | :--- |
-| **Nama Mahasiswa** | [Nama Lengkap Anda] |
-| **NIM** | [Nomor Induk Mahasiswa] |
-| **Program Studi** | [Nama Program Studi / Jurusan] |
-| **Mata Kuliah** | [Nama Mata Kuliah, misal: Pemrograman Perangkat Bergerak] |
-| **Dosen Pengampu** | [Nama Dosen & Gelar] |
-| **Repository GitHub** | [https://github.com/deaannd994-art/cibo_outdoor](https://github.com/deaannd994-art/cibo_outdoor) |
-
----
 
 ## 📌 Daftar Isi
 1. [Latar Belakang & Tujuan](#-latar-belakang--tujuan)
