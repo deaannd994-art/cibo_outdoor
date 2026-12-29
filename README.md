@@ -10,6 +10,7 @@
 
 > Proyek aplikasi mobile dan web responsif untuk layanan penyewaan (rental) serta e-commerce peralatan pendakian dan aktivitas luar ruang (*basecamp lokal Indonesia*). Dibangun menggunakan **Flutter & Dart** dengan pendekatan **Feature-First Clean Architecture**.
 
+</div>
 ---
 
 
